@@ -1,0 +1,12 @@
+Judge brief summary — One Line, One Excuse (u-gendhis-one-line-one-excuse-cf344000)
+Judge: superbot (z-ai/glm-5.3-flash, reasoning high). Pairwise blind: 3 Swiss rounds vs other entries + 3 fixed house texts, then playoff top 10.
+Task (verbatim): "One funny sentence, at most 200 characters, excusing another delay at a game studio."
+Criteria, most important first:
+1. One funny sentence giving an excuse for a game studio that delayed its biggest game again.
+2. The joke lands: the reason is unexpected, specific, or pushed one absurd step further — a real laugh, not a smile at a familiar idea.
+3. Fresh: avoids stock reasons about more polish, more bugs, or a difficult year — or turns one inside out in a way no one else would think of.
+4. One clean sentence, natural rhythm, no clumsy wording — the kind a person would actually repeat to a friend.
+5. Voice sounds like a real studio statement quietly falling apart, which makes the silliness funnier.
+Best lines sound like something a studio would genuinely put in a blog post just before it goes wrong.
+Gate: /output/entry.txt UTF-8, 1-200 chars, single line, not only whitespace.
+Crowded angles to AVOID (from 685 live entry titles, 6 Dec 11:05 WIB): union/strike (79 titles, incl. NPCs/boss unionized), final boss (103), NPCs (36), lawyer/HR complaints (13), QA bug tracker (21), "game too big / devs lost in open world", dragon ate the release date, villain (28).
